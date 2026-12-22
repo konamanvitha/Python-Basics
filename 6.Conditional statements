@@ -1,0 +1,92 @@
+## What are Conditional Statements?
+Conditional statements allow a program to make decisions based on whether a given condition is True or False.
+
+They help a program choose which block of code should execute.
+
+## Types of Conditional Statements
+
+### 1. if Statement
+Executes a block of code only when the condition is True.
+
+**Syntax:**
+```python
+if condition:
+    statement
+```
+
+**Example:**
+```python
+age = 20
+
+if age >= 18:
+    print("You are eligible to vote")
+```
+
+**Output:**
+You are eligible to vote
+
+### 2. if-else Statement
+Executes one block when the condition is True and another when it is False.
+
+**Example:**
+```python
+number = 7
+
+if number % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+```
+
+**Output:**
+Odd number
+
+### 3. if-elif-else Statement
+Used when multiple conditions need to be checked.
+
+**Example:**
+```python
+marks = 85
+
+if marks >= 90:
+    print("Excellent - Grade A")
+elif marks >= 75:
+    print("Very Good - Grade B")
+elif marks >= 50:
+    print("Good - Grade C")
+else:
+    print("Needs Improvement")
+```
+
+**Output:**
+Very Good - Grade B
+
+### 4. Nested if Statement
+An if statement written inside another if statement is called a nested if.
+
+**Example:**
+```python
+age = 22
+has_id = True
+
+if age >= 18:
+    if has_id:
+        print("Entry permitted")
+```
+
+**Output:**
+Entry permitted
+
+## Important Points
+- Conditions are evaluated as True or False.
+- Indentation defines the code block.
+- `elif` means else if.
+- `else` is optional.
+- Python uses comparison and logical operators in conditions.
+
+## Real-World Applications
+- Checking student grades.
+- Login authentication.
+- ATM withdrawal eligibility.
+- Age verification.
+- Online payment validation.
