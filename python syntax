@@ -1,0 +1,22 @@
+Syntax refers to the rules used to write Python programs.
+
+## Important Rules
+
+- Python uses indentation to define code blocks.
+- Statements usually end with a new line.
+- Python is case-sensitive.
+- Comments begin with #.
+- Proper spelling and indentation are important.
+
+## Comments in Python
+
+Comments are used to explain code. They are ignored during execution.
+
+Single-line comment:#
+```python
+# This is a comment
+print("Python")
+```
+
+## Indentation
+Indentation means spaces at the beginning of a line. It defines a block of code.
