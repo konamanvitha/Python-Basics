@@ -1,0 +1,27 @@
+Data types define the type of value stored in a variable.
+
+## Main Built-in Data Types
+
+1. **int:** Stores integer values.
+   Example: 10, 25, -5
+
+2. **float:** Stores decimal values.
+   Example: 10.5, 25.75
+
+3. **str:** Stores text.
+   Example: "Python"
+
+4. **bool:** Stores True or False.
+   Example: True
+
+5. **list:** Stores multiple values in an ordered, changeable collection.
+   Example: [10, 20, 30]
+
+6. **tuple:** Stores multiple values in an ordered, unchangeable collection.
+   Example: (10, 20, 30)
+
+7. **set:** Stores unique values.
+   Example: {10, 20, 30}
+
+8. **dict:** Stores data in key-value pairs.
+   Example: {"name": "Anvi", "age": 19}
