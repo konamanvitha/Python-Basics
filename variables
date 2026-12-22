@@ -1,0 +1,36 @@
+A variable is a named storage location used to store data.
+
+## Creating Variables
+Python does not require a separate declaration of variables.
+
+Example:
+```python
+name = "Anvi"
+age = 19
+marks = 85.5
+
+## Rules for Naming Variables
+
+- Must start with a letter or underscore.
+- Cannot start with a number.
+- Cannot contain spaces.
+- Cannot use Python keywords.
+- Variable names are case-sensitive.
+
+## Types of Variable Names
+
+```python
+name = "Anvi"
+_age = 19
+student_marks = 90
+```
+
+## Multiple Variable Assignment
+
+```python
+a, b, c = 10, 20, 30
+print(a, b, c)
+```
+
+Output:
+10 20 30
