@@ -1,0 +1,213 @@
+Python provides built-in collection data types to store and manage multiple values in a single variable.
+
+The four important collection data types are:
+
+1. List
+2. Tuple
+3. Set
+4. Dictionary
+
+Each collection has different properties and uses.
+
+---
+
+## 1. List
+
+### Definition
+A list is an ordered and mutable collection that stores multiple elements. It allows duplicate values and different data types.
+
+### Syntax
+```python
+my_list = [10, 20, 30, 40]
+```
+
+### Example
+```python
+fruits = ["Apple", "Banana", "Mango"]
+
+fruits.append("Orange")
+fruits[0] = "Grapes"
+
+print(fruits)
+```
+
+**Output:**
+```text
+['Grapes', 'Banana', 'Mango', 'Orange']
+```
+
+### Important List Methods
+- append() – Adds an element.
+- insert() – Adds an element at a specific position.
+- remove() – Removes a specified element.
+- pop() – Removes and returns an element.
+- sort() – Sorts the elements.
+- reverse() – Reverses the list.
+
+### Key Characteristics
+- Ordered collection.
+- Mutable (changeable).
+- Allows duplicate values.
+- Supports indexing and slicing.
+
+---
+
+## 2. Tuple
+
+### Definition
+A tuple is an ordered and immutable collection used to store multiple elements. It allows duplicate values.
+
+### Syntax
+```python
+my_tuple = (10, 20, 30, 40)
+```
+
+### Example
+```python
+colors = ("Red", "Green", "Blue")
+
+print(colors[0])
+print(colors[-1])
+```
+
+**Output:**
+```text
+Red
+Blue
+```
+
+### Important Tuple Methods
+- count() – Counts occurrences of an element.
+- index() – Returns the index of an element.
+
+### Key Characteristics
+- Ordered collection.
+- Immutable (unchangeable).
+- Allows duplicate values.
+- Supports indexing and slicing.
+- Uses parentheses ().
+
+---
+
+## 3. Set
+
+### Definition
+A set is an unordered collection of unique elements. It automatically removes duplicate values.
+
+### Syntax
+```python
+my_set = {10, 20, 30, 40}
+```
+
+### Example
+```python
+numbers = {10, 20, 30, 20, 40}
+
+numbers.add(50)
+
+print(numbers)
+```
+
+**Output:**
+```text
+{10, 20, 30, 40, 50}
+```
+
+Note: The display order of set elements is not guaranteed.
+
+### Important Set Methods
+- add() – Adds an element.
+- remove() – Removes an element.
+- discard() – Removes an element if present.
+- union() – Combines two sets.
+- intersection() – Finds common elements.
+- difference() – Finds elements present in one set but not the other.
+
+### Key Characteristics
+- Unordered collection.
+- Does not allow duplicate values.
+- Mutable collection.
+- Does not support indexing.
+- Elements must be hashable.
+
+---
+
+## 4. Dictionary
+
+### Definition
+A dictionary is a mutable collection that stores data in key-value pairs.
+
+Each key is unique and is used to access its corresponding value.
+
+### Syntax
+```python
+my_dict = {
+    "name": "Anvi",
+    "age": 19,
+    "branch": "CSE"
+}
+```
+
+### Example
+```python
+student = {
+    "name": "Anvi",
+    "age": 19,
+    "branch": "CSE"
+}
+
+student["age"] = 20
+student["city"] = "Hyderabad"
+
+print(student)
+```
+
+### Accessing Values
+```python
+print(student["name"])
+```
+
+**Output:**
+```text
+Anvi
+```
+
+### Important Dictionary Methods
+- keys() – Returns all keys.
+- values() – Returns all values.
+- items() – Returns key-value pairs.
+- get() – Retrieves a value.
+- update() – Adds or updates entries.
+- pop() – Removes an entry using its key.
+- clear() – Removes all entries.
+
+### Key Characteristics
+- Stores key-value pairs.
+- Mutable collection.
+- Keys must be unique and hashable.
+- Preserves insertion order.
+- Values can be of different data types.
+
+## 5. Real-World Applications
+
+**List:**
+Storing student marks, shopping cart products and employee names.
+
+**Tuple:**
+Storing fixed coordinates, dates and constant configuration values.
+
+**Set:**
+Removing duplicate records, finding common elements and comparing datasets.
+
+**Dictionary:**
+Storing student profiles, product details, user information and API data.
+
+---
+
+## 6. Conclusion
+
+List, Tuple, Set and Dictionary are important Python collection data types.
+
+They help programmers organize, store, access and manage data efficiently.
+
+Understanding these collections is essential for learning advanced Python concepts, Data Structures, Data Science and Artificial Intelligence.
